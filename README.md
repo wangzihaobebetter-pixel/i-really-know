@@ -1,5 +1,9 @@
 # I Really Know / 我真会
 
+> **历史独立版 · Earlier standalone edition**
+> [试答当前版案例](https://practice-desk.zihaowang333.chatgpt.site/ireallyknow/?lang=zh#/welcome) · [Current web app](https://practice-desk.zihaowang333.chatgpt.site/ireallyknow/?lang=en#/welcome) · [v6 source](https://github.com/wangzihaobebetter-pixel/i-really-know/tree/v6) · [v7 source](https://github.com/wangzihaobebetter-pixel/i-really-know/tree/v7)
+> 下方的教师流程、安装与密钥说明对应本仓库。The instructions below describe this historical edition.
+
 **Learning verification, not learning acceleration.**
 
 Bring a piece of work you have already written and name the room you are preparing for. The app reads it visibly, asks 4–7 questions that cannot be answered by copying, records your own read before showing any judgement, and brings loose links back from a different angle.
